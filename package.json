@@ -1,0 +1,23 @@
+{
+  "name": "tend",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "test": "npx jest",
+    "type-check": "tsc --noEmit",
+    "lint": "eslint . --ext .ts,.tsx",
+    "validate": "npm run type-check && npm run test"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.14",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.2.5",
+    "typescript": "^5.8.3"
+  },
+  "jest": {
+    "preset": "ts-jest",
+    "testEnvironment": "node",
+    "roots": ["<rootDir>/__tests__"],
+    "moduleFileExtensions": ["ts", "tsx", "js"]
+  }
+}
